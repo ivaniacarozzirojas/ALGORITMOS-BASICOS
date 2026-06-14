@@ -12,6 +12,6 @@ public class Aplicacion {
         System.out.println("¿Ivania es Palindromo? " + Algoritmos.esPalindromo("Ivania"));
         System.out.println("¿Reconocer es Palindromo? " +Algoritmos.esPalindromo("Reconocer"));
         System.out.println("Secuencia FizzBuzz:");
-        Algoritmos.secuencaFizzBuzz(15);
+        Algoritmos.secuenciaFizzBuzz(15);
     }
 }

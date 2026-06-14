@@ -37,7 +37,7 @@ public class Algoritmos{
         return texto.equalsIgnoreCase(textoenReversa);
     }
     // Secuenca FizzBuzz
-    public static void secuencaFizzBuzz(int numero){
+    public static void secuenciaFizzBuzz(int numero){
         for(int i=1; i<= numero; i++){
             if(i % 3 == 0 && i % 5 == 0){
                 System.out.print("FizzBuzz ");
